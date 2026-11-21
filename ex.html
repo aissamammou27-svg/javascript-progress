@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <script>
+ p = document.createElement('p').textContent = hey
+    </script> -->
+
+    <!-- <script>
+  const x = document.createElement('h2')
+  x.textContent = "hello"
+  document.body.appendChild(x)
+
+  document.body.removeChild(x)
+</script> -->
+
+    <!-- <button id="c">click here</button>
+
+<script>
+  x=document.getElementById("c")
+  x.addEventListener("click",function(){alert("salut")})
+  document.body.appendChild(x)
+</script> -->
+
+    <!-- <p id="k">0</p>
+<button id="b">compter</button>
+<script>
+  x=document.getElementById("k")
+  c=document.getElementById("b")
+  cpt = 0;
+  c.addEventListener("click",function(){
+   cpt++;
+x.textContent = cpt
+  })
+</script> -->
+
+    <!-- <p id="k">0</p>
+<button id="b">+</button>
+<button id="a">-</button>
+<script>
+  x=document.getElementById("k")
+  c=document.getElementById("b")
+  d=document.getElementById("a")
+  cpt = 0;
+  c.addEventListener("click",function(){
+   cpt++;
+x.textContent = cpt
+  })
+   d.addEventListener("click",function(){
+   cpt-=1;
+x.textContent = cpt
+  })
+</script> -->
+
+    <!-- <p id="para">0</p>
+    <button id="up">+</button>
+    <button id="down">-</button>
+    <script>
+      para = document.getElementById("para");
+      up = document.getElementById("up");
+      down = document.getElementById("down");
+      cpt = 0;
+      up.addEventListener("click",  () => {
+        cpt++;
+        para.textContent = cpt;
+        down.removeAttribute("disabled","")
+      });
+
+      down.addEventListener("click",  () => {
+        if (para.textContent>0 ) { 
+        cpt--;
+        para.textContent = cpt;
+        
+        }else if (para.textContent == 0){
+          down.setAttribute("disabled","");
+        }
+      }
+    );
+    </script> -->
+
+    <input type="number" id="input" placeholder="saisir votre age" />
+    <button id="button">submit</button>
+    <p id="para"></p>
+    <script>
+      input = document.getElementById("input");
+      button = document.getElementById("button");
+      para = document.getElementById("para");
+      button.addEventListener("click", () => {
+        if (input.value < 18) {
+          para.textContent = "non";
+          para.style.color = "red";
+        } else if (input.value >= 18 && input.value <= 40) {
+          para.textContent = "oui";
+          para.style.color = "green";
+        } else {
+          para.textContent = "verifier";
+        }
+      });
+    </script>
+  </body>
+</html>
