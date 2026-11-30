@@ -96,7 +96,7 @@
 // symbole=prompt("Ecrire votre symbole : ")
 // console.log(calculatrice(a,b))
 
-
+// cas switch case 
 
 // function calculatrice(a,b){
 //   switch (symbole){
