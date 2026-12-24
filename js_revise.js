@@ -170,7 +170,7 @@
 
 const nombreMystère= Math.floor(Math.random()*100) + 1;
 let propositions = []
-let liste =""
+// let liste =""
 let compteur=0
 let gagne = false
 
@@ -178,7 +178,7 @@ let gagne = false
 while (compteur <7 && gagne==false ){
   // afficher les nombres proposés dans l array
   if(compteur>0){
-  alert("Nombres déjà proposés : " + liste);
+  alert("Nombres déjà proposés : " + propositions.join(", "));
 }
   let nombre = +prompt("Deviner un nombre entre 1 et 100 : ")
   // pour chercher si le nombre existe ou pas
@@ -197,7 +197,7 @@ if (isNaN(nombre) || nombre % 1 !=0){
 // Bonus 2 : Refusés les nombres inférieurs à 1 ou supérieurs à 100
 
 else if ( nombre <1 || nombre >100){
-  alert("le nombre doir être entre 1 et 100 ")
+  alert("le nombre doit être entre 1 et 100 ")
 }
 
 // Bonus 3 : pas deux fois le même nombre
@@ -210,11 +210,11 @@ else if (existe == true){
     propositions[compteur] = nombre;
     compteur++;
 
-    if(liste == ""){
-      liste += nombre
-    }else{
-      liste+= ", " + nombre
-    }
+    // if(liste == ""){
+    //   liste += nombre
+    // }else{
+    //   liste+= ", " + nombre
+    // }
 
     // comparer les nombres 
     if(nombre > nombreMystère){
@@ -230,14 +230,14 @@ else if (existe == true){
 }
 
 // Fin du jeu
-if (gagne == true) {
+if (gagne) {
   alert("Victoire !")
 }else{
   alert("Défaite !")
 }
 
 alert("le nombre mystère était : " + nombreMystère)
-alert("Vos propositions : " + liste)
+alert("Vos propositions : " + propositions.join(", "))
 alert("Nombre de tentatives : " + compteur)
 
 
